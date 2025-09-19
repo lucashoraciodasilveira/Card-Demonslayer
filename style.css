@@ -1,0 +1,185 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@keyframes brilho {
+    0% {
+        box-shadow: 4px 4px 8px rgba(255, 0, 0, 0.274);
+    }
+
+    50% {
+        box-shadow: 4px 4px 8px rgb(255, 0, 0);
+    }
+
+    100% {
+        box-shadow: 4px 4px 8px rgba(255, 0, 0, 0.274);
+    }
+}
+
+@keyframes piscar {
+    0% {
+        opacity: 1;
+        /*transparente*/
+    }
+
+    39% {
+        opacity: 1;
+    }
+
+    43% {
+        opacity: 0;
+    }
+
+    45% {
+        opacity: 1;
+    }
+
+    46% {
+        opacity: 0;
+
+    }
+
+    49% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 1;
+        /*visivel*/
+    }
+
+    100% {
+        opacity: 1;
+        /*volta a ser transparente*/
+    }
+}
+
+.quantico-regular {
+    font-family: "Quantico", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.quantico-bold {
+    font-family: "Quantico", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.quantico-regular-italic {
+    font-family: "Quantico", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.quantico-bold-italic {
+    font-family: "Quantico", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.almendra-regular {
+    font-family: "Almendra", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.almendra-bold {
+    font-family: "Almendra", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.almendra-regular-italic {
+    font-family: "Almendra", serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.almendra-bold-italic {
+    font-family: "Almendra", serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+main {
+    display: block;
+    background-color: rgb(0, 0, 0);
+    margin: 0px 0px 10px 0px;
+    padding: 20px;
+}
+
+header {
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    background-size: 100% 2px;
+    /*largura total e 2px de altura*/
+
+}
+
+h1 {
+    font-family: 'Almendra';
+    text-align: center;
+    font-size: 4em;
+    background-image: radial-gradient(circle, rgb(97, 8, 8), black);
+    color: rgb(0, 0, 0);
+    animation-name: piscar;
+    animation-duration: 8s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    text-shadow:
+        0 0 5px red,
+        0 0 10px red,
+        0 0 20px crimson,
+        0 0 40px darkred;
+}
+
+main>p {
+    color: white;
+    font-family: 'quantico';
+    text-align: center;
+}
+
+footer {
+    background-color: rgb(0, 0, 0);
+    padding: 20px;
+}
+
+footer>p {
+    color: white;
+    font-family: 'quantico';
+    text-align: center;
+    border-top: 2px solid transparent;
+    border-image: radial-gradient(circle, rgb(80, 80, 80), black)1;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+}
+
+html,
+body {
+    height: 100%;
+}
+
+picture {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    margin: 15px;
+}
+
+.imagem {
+    border-radius: 40%;
+    box-shadow: 4px 4px 8px rgba(255, 0, 0, 0.603);
+    transition: all 0.3s ease;
+}
+
+.imagem:hover {
+    transform: translateY(-5px);
+    animation: brilho 2s infinite;
+}
